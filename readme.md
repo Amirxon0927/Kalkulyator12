@@ -1,0 +1,2 @@
+Kalkulyator loyihasi
+loyihani korganingiz uchun rahmat
